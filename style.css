@@ -433,14 +433,6 @@ p:last-child {
   gap: 0.75rem;
 }
 
-.copy-feedback {
-  width: 100%;
-  min-height: 1.25rem;
-  font-size: 0.88rem;
-  font-weight: 600;
-  color: var(--teal-dark);
-}
-
 /* Footer */
 .site-footer {
   background-color: var(--slate-blue);
