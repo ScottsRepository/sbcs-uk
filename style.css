@@ -365,12 +365,30 @@ p:last-child {
   margin-bottom: 0.5rem;
 }
 
-.text-link {
+.fact-actions {
   margin-top: auto;
-  padding-top: 1rem;
-  font-size: 0.92rem;
+  padding-top: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.7rem;
+}
+
+.fact-button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  width: 100%;
+}
+
+.fact-button-row .btn {
+  flex: 1 1 auto;
+}
+
+.text-link {
+  font-size: 0.88rem;
   font-weight: 600;
-  color: var(--slate-blue);
+  color: var(--teal-dark);
 }
 
 /* About & Channel Assets */
