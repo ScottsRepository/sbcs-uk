@@ -1,19 +1,35 @@
-document.addEventListener('DOMContentLoaded', () => {
-  const emailLink = document.querySelector('[data-copy-email]');
-  const feedbackEl = document.getElementById('copy-feedback');
+document.addEventListener("DOMContentLoaded", () => {
+  const yearEl = document.getElementById("current-year");
+  if (yearEl) {
+    yearEl.textContent = String(new Date().getFullYear());
+  }
 
-  if (!emailLink || !feedbackEl) return;
+  const copyBtn = document.getElementById("copy-email-btn");
+  const feedbackEl = document.getElementById("copy-feedback");
 
-  emailLink.addEventListener('click', () => {
-    const address = emailLink.getAttribute('data-copy-email') || 'hello@sbcs.uk';
-    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
-      navigator.clipboard.writeText(address).then(() => {
-        feedbackEl.textContent = `Copied ${address} to clipboard.`;
-      }).catch(() => {
-        feedbackEl.textContent = `Enquiries: ${address}`;
-      });
-    } else {
-      feedbackEl.textContent = `Enquiries: ${address}`;
-    }
-  });
+  if (copyBtn && feedbackEl) {
+    copyBtn.addEventListener("click", async () => {
+      const email = copyBtn.getAttribute("data-email") || "hello@sbcs.uk";
+
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(email);
+        } else {
+          const tempInput = document.createElement("textarea");
+          tempInput.value = email;
+          tempInput.setAttribute("readonly", "");
+          tempInput.style.position = "absolute";
+          tempInput.style.left = "-9999px";
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          document.execCommand("copy");
+          document.body.removeChild(tempInput);
+        }
+
+        feedbackEl.textContent = `${email} copied to clipboard.`;
+      } catch (_err) {
+        feedbackEl.textContent = `Send enquiries directly to ${email}.`;
+      }
+    });
+  }
 });
