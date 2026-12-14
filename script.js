@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   primaryNav.querySelectorAll('a').forEach((link) => {
     link.addEventListener('click', () => {
-      if (window.innerWidth <= 900) {
+      if (window.innerWidth <= 960) {
         closeMenu();
       }
     });
@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 900) {
+    if (window.innerWidth > 960) {
       closeMenu();
     }
   });
