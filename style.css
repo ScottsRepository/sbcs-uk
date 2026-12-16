@@ -121,23 +121,27 @@ a:hover {
   z-index: 200;
   background-color: var(--color-white);
   border-bottom: 1px solid var(--color-border);
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 .header-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
+  gap: 0.5rem;
   min-height: 76px;
+  max-width: 100%;
 }
 
 .brand-link {
   display: inline-flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.55rem;
   text-decoration: none;
   color: var(--color-ink);
-  flex-shrink: 0;
+  flex-shrink: 1;
+  min-width: 0;
 }
 
 .brand-logo {
@@ -151,19 +155,22 @@ a:hover {
 .brand-text {
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .brand-name {
   font-family: var(--font-heading);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: var(--color-primary);
   line-height: 1.2;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .brand-domain {
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   color: var(--color-accent-dark);
   font-weight: 600;
   white-space: nowrap;
@@ -172,7 +179,8 @@ a:hover {
 .primary-nav {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.65rem;
+  min-width: 0;
 }
 
 .nav-list {
@@ -181,13 +189,15 @@ a:hover {
   list-style: none;
   margin: 0;
   padding: 0;
-  gap: 0.9rem;
+  gap: 0.55rem;
 }
 
 .nav-list a {
+  display: inline-block;
+  padding: 0.25rem 0.15rem;
   text-decoration: none;
   font-weight: 500;
-  font-size: 0.9rem;
+  font-size: 0.84rem;
   color: var(--color-ink);
   white-space: nowrap;
 }
@@ -201,11 +211,12 @@ a:hover {
 .header-actions {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.55rem;
+  flex-shrink: 0;
 }
 
 .email-link {
-  font-size: 0.9rem;
+  font-size: 0.84rem;
   font-weight: 600;
   color: var(--color-accent-dark);
   text-decoration: none;
@@ -228,6 +239,7 @@ a:hover {
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
   cursor: pointer;
+  flex-shrink: 0;
 }
 
 .nav-toggle-bar {
@@ -255,9 +267,10 @@ a:hover {
 }
 
 .header-actions .btn {
-  padding: 0.65rem 1rem;
-  font-size: 0.9rem;
+  padding: 0.58rem 0.82rem;
+  font-size: 0.84rem;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .btn-primary {
@@ -629,8 +642,15 @@ a:hover {
   color: #D9ECEA;
 }
 
-/* Responsive layout */
+/* Tablet layout */
 @media (max-width: 1180px) {
+  .email-link {
+    display: none;
+  }
+}
+
+/* Responsive layout */
+@media (max-width: 960px) {
   .hero-grid,
   .about-grid,
   .feature-grid {
@@ -671,6 +691,10 @@ a:hover {
     flex-direction: column;
     align-items: flex-start;
     width: 100%;
+  }
+
+  .email-link {
+    display: inline-block;
   }
 }
 
