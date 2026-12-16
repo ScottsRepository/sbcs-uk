@@ -1,14 +1,74 @@
 [
   {
+    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "source": "The Hacker News",
+    "date": "2026-12-15",
+    "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
+  },
+  {
+    "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+    "source": "The Hacker News",
+    "date": "2026-12-15",
+    "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html"
+  },
+  {
     "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
     "source": "The Hacker News",
     "date": "2026-12-14",
     "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
   },
   {
+    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "source": "The Hacker News",
+    "date": "2026-12-14",
+    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+  },
+  {
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "source": "The Hacker News",
+    "date": "2026-12-13",
+    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+  },
+  {
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "source": "The Hacker News",
+    "date": "2026-12-11",
+    "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
+  },
+  {
+    "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+    "source": "NCSC",
+    "date": "2026-12-09",
+    "link": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
+  },
+  {
     "title": "DCMS cyber security newsletter - December 2026: National Cyber Action Plan",
     "source": "GOV.UK",
     "date": "2026-12-09",
     "link": "https://www.gov.uk/government/publications/dcms-cyber-security-newsletter-december-2026/dcms-cyber-security-newsletter-december-2026"
+  },
+  {
+    "title": "Outsourced IT? Make Cyber Essentials easier",
+    "source": "NCSC",
+    "date": "2026-12-02",
+    "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier"
+  },
+  {
+    "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+    "source": "NCSC",
+    "date": "2026-12-02",
+    "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
+  },
+  {
+    "title": "NCSC statement on recent post-quantum cryptography research",
+    "source": "NCSC",
+    "date": "2026-12-01",
+    "link": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
+  },
+  {
+    "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+    "source": "NCSC",
+    "date": "2026-11-24",
+    "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc"
   }
 ]
