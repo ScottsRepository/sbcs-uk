@@ -127,7 +127,7 @@ a:hover {
   background-color: var(--color-white);
   border-bottom: 1px solid var(--color-border);
   max-width: 100%;
-  overflow-x: clip;
+  overflow: visible;
 }
 
 .header-inner {
@@ -681,7 +681,10 @@ a:hover {
   .primary-nav {
     display: none;
     position: absolute;
-    top: 76px;
+    top: 100%;
+    z-index: 300;
+    max-height: calc(100dvh - 76px);
+    overflow-y: auto;
     left: 0;
     right: 0;
     background-color: var(--color-white);
@@ -791,4 +794,12 @@ a:hover {
     margin-top: 1rem;
     margin-bottom: 1.5rem;
   }
+}
+
+/* Mobile menu and section image fix 2026-12-16 */
+@media (max-width: 960px) {
+  .site-header { overflow: visible; }
+  .primary-nav.is-open { display: flex; }
+  .nav-toggle { position: relative; z-index: 301; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+  .section-banner-figure, .section-hero-figure { width: 100%; }
 }
