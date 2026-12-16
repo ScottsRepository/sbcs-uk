@@ -714,6 +714,8 @@ a:hover {
 /* Section hero images */
 .section-hero-panel { padding: 1rem; }
 .section-hero-figure { margin: 0; }
-.section-hero-image { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 571; object-fit: cover; border-radius: var(--radius-md); border: 1px solid var(--color-border); background-color: var(--color-surface); }
+.section-hero-image { display: block; width: 100%; height: auto; border-radius: var(--radius-md); border: 1px solid var(--color-border); background-color: var(--color-surface); }
+.section-banner-figure { margin: 1.5rem 0 2rem; }
+.section-banner-image { display: block; width: 100%; height: auto; border-radius: var(--radius-md); border: 1px solid var(--color-border); background-color: var(--color-surface); }
 .section-hero-caption { display: grid; gap: 0.25rem; padding: 1rem 0.5rem 0.25rem; text-align: center; }
 .section-hero-caption .badge-title { margin-top: 0; }
