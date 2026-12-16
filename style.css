@@ -630,7 +630,7 @@ a:hover {
 }
 
 /* Responsive layout */
-@media (max-width: 960px) {
+@media (max-width: 1180px) {
   .hero-grid,
   .about-grid,
   .feature-grid {
