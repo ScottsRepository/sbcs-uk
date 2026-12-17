@@ -1,5 +1,17 @@
 [
   {
+    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "source": "The Hacker News",
+    "date": "2026-12-17",
+    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+  },
+  {
+    "title": "Supporting the UK through the migration to post-quantum cryptography",
+    "source": "NCSC",
+    "date": "2026-12-16",
+    "link": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
+  },
+  {
     "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
     "source": "The Hacker News",
     "date": "2026-12-15",
@@ -58,17 +70,5 @@
     "source": "NCSC",
     "date": "2026-12-02",
     "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
-  },
-  {
-    "title": "NCSC statement on recent post-quantum cryptography research",
-    "source": "NCSC",
-    "date": "2026-12-01",
-    "link": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
-  },
-  {
-    "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
-    "source": "NCSC",
-    "date": "2026-11-24",
-    "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc"
   }
 ]
