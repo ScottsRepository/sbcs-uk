@@ -1,5 +1,17 @@
 [
   {
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "source": "The Hacker News",
+    "date": "2026-12-18",
+    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+  },
+  {
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "source": "The Hacker News",
+    "date": "2026-12-18",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+  },
+  {
     "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
     "source": "The Hacker News",
     "date": "2026-12-17",
@@ -58,17 +70,5 @@
     "source": "GOV.UK",
     "date": "2026-12-09",
     "link": "https://www.gov.uk/government/publications/dcms-cyber-security-newsletter-december-2026/dcms-cyber-security-newsletter-december-2026"
-  },
-  {
-    "title": "Outsourced IT? Make Cyber Essentials easier",
-    "source": "NCSC",
-    "date": "2026-12-02",
-    "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier"
-  },
-  {
-    "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-    "source": "NCSC",
-    "date": "2026-12-02",
-    "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
   }
 ]
