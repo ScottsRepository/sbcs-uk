@@ -1,5 +1,11 @@
 [
   {
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "source": "The Hacker News",
+    "date": "2026-12-19",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+  },
+  {
     "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
     "source": "The Hacker News",
     "date": "2026-12-18",
@@ -64,11 +70,5 @@
     "source": "NCSC",
     "date": "2026-12-09",
     "link": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
-  },
-  {
-    "title": "DCMS cyber security newsletter - December 2026: National Cyber Action Plan",
-    "source": "GOV.UK",
-    "date": "2026-12-09",
-    "link": "https://www.gov.uk/government/publications/dcms-cyber-security-newsletter-december-2026/dcms-cyber-security-newsletter-december-2026"
   }
 ]
