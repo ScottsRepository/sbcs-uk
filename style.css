@@ -122,7 +122,7 @@ a:hover {
   background-color: var(--color-white);
   border-bottom: 1px solid var(--color-border);
   max-width: 100%;
-  overflow-x: clip;
+  overflow: visible;
 }
 
 .header-inner {
@@ -676,7 +676,7 @@ a:hover {
     box-shadow: var(--shadow-card);
   }
 
-  .primary-nav.is-open { display: flex !important; visibility: visible; opacity: 1; z-index: 60; } .nav-toggle { cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; } .primary-nav.is-open {
+  .nav-toggle-check:checked ~ .primary-nav { display: flex !important; visibility: visible; opacity: 1; z-index: 60; } .primary-nav.is-open { display: flex !important; visibility: visible; opacity: 1; z-index: 60; } .nav-toggle { cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; } .primary-nav.is-open {
     display: flex;
   }
 

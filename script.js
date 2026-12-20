@@ -4,7 +4,7 @@
     var primaryNav = document.getElementById('primary-nav');
     if (!navToggle || !primaryNav) return;
     navToggle.setAttribute('data-nav-ready', 'true');
-    function closeMenu() {
+    function closeMenu() { var navCheck = document.getElementById('nav-toggle-check'); if (navCheck) { navCheck.checked = false; }
       navToggle.setAttribute('aria-expanded', 'false');
       primaryNav.classList.remove('is-open');
     }
