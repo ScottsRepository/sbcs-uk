@@ -1,0 +1,21 @@
+{
+  "channel_id": "UCspkZteLYXsuK5F8_2ZS76A",
+  "timezone": "Europe/London",
+  "updated_at": "2026-12-19",
+  "latest_video": {
+    "video_id": "TLQXHLrf86U",
+    "title": "Small Business Cyber Myths: The Series Small Businesses Actually Need",
+    "date": "2026-12-17",
+    "watch_url": "https://youtu.be/TLQXHLrf86U",
+    "thumbnail_url": "https://i.ytimg.com/vi/TLQXHLrf86U/hqdefault.jpg",
+    "kind": "long_form"
+  },
+  "latest_short": {
+    "video_id": "Q0QZf0hpk7Q",
+    "title": "Relax this weekend. Keep the basics on.",
+    "date": "2026-12-19",
+    "watch_url": "https://youtube.com/shorts/Q0QZf0hpk7Q",
+    "thumbnail_url": "https://i.ytimg.com/vi/Q0QZf0hpk7Q/hqdefault.jpg",
+    "kind": "short"
+  }
+}
