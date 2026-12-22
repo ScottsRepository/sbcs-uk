@@ -1,5 +1,29 @@
 [
   {
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "source": "The Hacker News",
+    "date": "2026-12-22",
+    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+  },
+  {
+    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    "source": "The Hacker News",
+    "date": "2026-12-22",
+    "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+  },
+  {
+    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "source": "The Hacker News",
+    "date": "2026-12-21",
+    "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+  },
+  {
+    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+    "source": "The Hacker News",
+    "date": "2026-12-21",
+    "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+  },
+  {
     "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
     "source": "The Hacker News",
     "date": "2026-12-19",
@@ -46,29 +70,5 @@
     "source": "The Hacker News",
     "date": "2026-12-14",
     "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
-  },
-  {
-    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-    "source": "The Hacker News",
-    "date": "2026-12-14",
-    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
-  },
-  {
-    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-    "source": "The Hacker News",
-    "date": "2026-12-13",
-    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
-  },
-  {
-    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-    "source": "The Hacker News",
-    "date": "2026-12-11",
-    "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
-  },
-  {
-    "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
-    "source": "NCSC",
-    "date": "2026-12-09",
-    "link": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
   }
 ]
