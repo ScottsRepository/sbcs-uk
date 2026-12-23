@@ -1,5 +1,23 @@
 [
   {
+    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "source": "The Hacker News",
+    "date": "2026-12-23",
+    "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+  },
+  {
+    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+    "source": "The Hacker News",
+    "date": "2026-12-22",
+    "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+  },
+  {
+    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "source": "The Hacker News",
+    "date": "2026-12-22",
+    "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+  },
+  {
     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
     "source": "The Hacker News",
     "date": "2026-12-22",
@@ -52,23 +70,5 @@
     "source": "NCSC",
     "date": "2026-12-16",
     "link": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
-  },
-  {
-    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-    "source": "The Hacker News",
-    "date": "2026-12-15",
-    "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
-  },
-  {
-    "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-    "source": "The Hacker News",
-    "date": "2026-12-15",
-    "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html"
-  },
-  {
-    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-    "source": "The Hacker News",
-    "date": "2026-12-14",
-    "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
   }
 ]
