@@ -1,5 +1,17 @@
 [
   {
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "source": "The Hacker News",
+    "date": "2026-12-23",
+    "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+  },
+  {
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "source": "The Hacker News",
+    "date": "2026-12-23",
+    "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+  },
+  {
     "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
     "source": "The Hacker News",
     "date": "2026-12-23",
@@ -58,17 +70,5 @@
     "source": "The Hacker News",
     "date": "2026-12-18",
     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
-  },
-  {
-    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-    "source": "The Hacker News",
-    "date": "2026-12-17",
-    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
-  },
-  {
-    "title": "Supporting the UK through the migration to post-quantum cryptography",
-    "source": "NCSC",
-    "date": "2026-12-16",
-    "link": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
   }
 ]
