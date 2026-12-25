@@ -1,5 +1,11 @@
 [
   {
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "source": "The Hacker News",
+    "date": "2026-12-25",
+    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+  },
+  {
     "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
     "source": "The Hacker News",
     "date": "2026-12-23",
@@ -64,11 +70,5 @@
     "source": "The Hacker News",
     "date": "2026-12-18",
     "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
-  },
-  {
-    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-    "source": "The Hacker News",
-    "date": "2026-12-18",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
   }
 ]
