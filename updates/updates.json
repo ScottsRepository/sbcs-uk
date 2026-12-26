@@ -1,5 +1,11 @@
 [
   {
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "source": "The Hacker News",
+    "date": "2026-12-26",
+    "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+  },
+  {
     "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
     "source": "The Hacker News",
     "date": "2026-12-25",
@@ -64,11 +70,5 @@
     "source": "The Hacker News",
     "date": "2026-12-19",
     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
-  },
-  {
-    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-    "source": "The Hacker News",
-    "date": "2026-12-18",
-    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
   }
 ]
