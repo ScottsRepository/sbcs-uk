@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=20261220-3">
+  <link rel="stylesheet" href="../style.css?v=20261227-1">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -238,6 +238,42 @@
         </div>
       </div>
     </section>
+    <section class="section-block section-mist"><div class="container">
+        <div class="sbcs-enquiry-card" id="enquiry">
+          <h2>Ask Small Business Cyber Solutions</h2>
+          <p>Tell us briefly what you need. Please do not include passwords, codes or bank details. We aim to reply within one working day.</p>
+          <p>Prefer email? Contact us at <a href="mailto:hello@sbcs.uk">hello@sbcs.uk</a>.</p>
+          <form class="sbcs-enquiry-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="f8cd89cf-f9e2-480b-8723-669c2560c831">
+            <input type="hidden" name="subject" value="New enquiry from sbcs.uk">
+            <input type="hidden" name="from_name" value="Small Business Cyber Solutions Website">
+            <input type="hidden" name="redirect" value="https://sbcs.uk/thank-you">
+            <input type="checkbox" name="botcheck" class="hidden" style="display: none;" tabindex="-1" aria-hidden="true">
+            <div class="sbcs-field"><label for="sbcs-name">Your name <span aria-hidden="true">*</span></label><input type="text" id="sbcs-name" name="name" required maxlength="100" autocomplete="name"></div>
+            <div class="sbcs-field"><label for="sbcs-business">Business name <span aria-hidden="true">*</span></label><input type="text" id="sbcs-business" name="business_name" required maxlength="150" autocomplete="organization"></div>
+            <div class="sbcs-field"><label for="sbcs-email">Email <span aria-hidden="true">*</span></label><input type="email" id="sbcs-email" name="email" required maxlength="254" autocomplete="email"></div>
+            <div class="sbcs-field"><label for="sbcs-team-size">Team size <span aria-hidden="true">*</span></label><select id="sbcs-team-size" name="team_size" required><option value="">Choose</option><option>1 to 5</option><option>6 to 15</option><option>16 to 30</option><option>31 or more</option></select></div>
+            <div class="sbcs-field"><label for="sbcs-help-with">What do you need help with? <span aria-hidden="true">*</span></label><select id="sbcs-help-with" name="help_with" required><option value="">Choose</option><option>Basics Check</option><option>Setup and Tidy Up</option><option>Ongoing Support</option><option>Incident Plan</option><option>Not sure yet</option></select></div>
+            <fieldset class="sbcs-fieldset"><legend>What is worrying you?</legend>
+              <label class="sbcs-checkbox-label"><input type="checkbox" name="worries[]" value="Email safety"><span>Email safety</span></label>
+              <label class="sbcs-checkbox-label"><input type="checkbox" name="worries[]" value="Passwords and extra sign-in protection"><span>Passwords and extra sign-in protection</span></label>
+              <label class="sbcs-checkbox-label"><input type="checkbox" name="worries[]" value="Backups"><span>Backups</span></label>
+              <label class="sbcs-checkbox-label"><input type="checkbox" name="worries[]" value="Payment safety"><span>Payment safety</span></label>
+              <label class="sbcs-checkbox-label"><input type="checkbox" name="worries[]" value="Having an incident plan"><span>Having an incident plan</span></label>
+              <label class="sbcs-checkbox-label"><input type="checkbox" name="worries[]" value="Something else"><span>Something else</span></label>
+            </fieldset>
+            <p class="sbcs-warning">Please do not include passwords, codes or bank details.</p>
+            <div class="sbcs-field"><label for="sbcs-something-else">Something else, please explain</label><textarea id="sbcs-something-else" name="something_else" maxlength="1000" rows="3" placeholder="Tell us what you are looking for. Do not include passwords, codes or bank details."></textarea></div>
+            <div class="sbcs-field"><label for="sbcs-message">Tell us briefly</label><textarea id="sbcs-message" name="message" maxlength="2000" rows="5" placeholder="Do not include passwords, codes or bank details."></textarea></div>
+            <div class="sbcs-field"><label for="sbcs-source">How did you hear about SBCS?</label><select id="sbcs-source" name="source"><option value="">Choose</option><option>Google</option><option>Facebook</option><option>Instagram</option><option>LinkedIn</option><option>YouTube</option><option>TikTok</option><option>Partner referral</option><option>Networking</option><option>Other</option></select></div>
+            <div class="sbcs-field"><label class="sbcs-checkbox-label"><input type="checkbox" id="sbcs-consent" name="consent" value="Yes" required><span>I agree Small Business Cyber Solutions can contact me about this enquiry. <span aria-hidden="true">*</span></span></label>
+            <p class="sbcs-privacy-note">Enquiries are handled using Web3Forms and hCaptcha as processors, with seven day retention on Web3Forms. Read our <a href="../privacy/">privacy notice</a> for full details.</p></div>
+            <div class="sbcs-captcha-wrap"><div class="h-captcha" data-sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2"></div></div>
+            <button type="submit" class="btn btn-primary sbcs-submit-btn">Send enquiry</button>
+          </form>
+          <script src="https://web3forms.com/client/script.js" async defer></script>
+        </div>
+      </div></section>
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">
@@ -248,6 +284,7 @@
       <div class="footer-links">
         <a href="../">sbcs.uk</a>
         <a href="mailto:hello@sbcs.uk">hello@sbcs.uk</a>
+        <a href="../privacy/">Privacy</a>
       </div>
     </div>
   </footer>
