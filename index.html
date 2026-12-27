@@ -290,6 +290,15 @@
     </div>
   </footer>
   <script src="script.js?v=20261220-3"></script>
+  <script>
+    document.querySelectorAll('.sbcs-enquiry-form').forEach(function (form) {
+      form.addEventListener('submit', function () {
+        form.querySelectorAll('[name="g-recaptcha-response"]').forEach(function (field) {
+          field.remove();
+        });
+      });
+    });
+  </script>
   <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>
