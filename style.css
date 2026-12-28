@@ -140,8 +140,7 @@ a:hover {
   gap: 0.55rem;
   text-decoration: none;
   color: var(--color-ink);
-  flex-shrink: 1;
-  min-width: 0;
+  flex-shrink: 0;
 }
 
 .brand-logo {
@@ -165,8 +164,6 @@ a:hover {
   color: var(--color-primary);
   line-height: 1.2;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .brand-domain {
@@ -784,3 +781,12 @@ a:hover {
 .nav-list{min-width:0}
 @media(max-width:1240px){.email-link{display:none}.nav-list{gap:.35rem}.nav-list a{font-size:.8rem;padding-left:.05rem;padding-right:.05rem}.header-actions .btn{padding:.6rem .8rem;font-size:.88rem;white-space:nowrap}.brand-name{font-size:.84rem}}
 @media(max-width:1120px){.nav-toggle{display:inline-flex}.primary-nav{display:none;position:absolute;top:76px;left:0;right:0;background-color:var(--color-white);border-bottom:1px solid var(--color-border);padding:1.25rem;flex-direction:column;align-items:flex-start;gap:1rem;box-shadow:var(--shadow-card)}.nav-toggle-check:checked ~ .primary-nav{display:flex!important;visibility:visible;opacity:1;z-index:60}.primary-nav.is-open{display:flex!important;visibility:visible;opacity:1;z-index:60}.nav-list{flex-direction:column;align-items:flex-start;gap:.75rem;width:100%}.header-actions{flex-direction:column;align-items:flex-start;width:100%}.email-link{display:inline-block}}
+
+/* Header width and spacing fix, 28 December 2026 */
+.site-header .container{max-width:1440px}
+.header-inner{gap:1rem}
+.primary-nav{gap:1rem}
+.nav-list{gap:.45rem}
+.header-actions{gap:.85rem;margin-left:.5rem}
+.email-link{margin-left:.35rem}
+@media(max-width:1120px){.site-header .container{max-width:1120px}.header-actions{margin-left:0}.email-link{margin-left:0}}
