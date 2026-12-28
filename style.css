@@ -790,3 +790,38 @@ a:hover {
 .header-actions{gap:.85rem;margin-left:.5rem}
 .email-link{margin-left:.35rem}
 @media(max-width:1120px){.site-header .container{max-width:1120px}.header-actions{margin-left:0}.email-link{margin-left:0}}
+
+
+/* Header and hero logo correction, 28 December 2026 second pass */
+.site-header .container{max-width:1600px;padding-left:2rem;padding-right:2rem}
+.header-inner{gap:1.25rem;flex-wrap:nowrap}
+.brand-link{flex:0 0 auto;min-width:max-content}
+.brand-text{flex:0 0 auto;min-width:max-content;overflow:visible}
+.brand-name,.brand-domain{overflow:visible;text-overflow:clip;max-width:none}
+.primary-nav{flex:1 1 auto;min-width:0;gap:1.25rem;flex-wrap:nowrap}
+.nav-list{flex:0 1 auto;flex-wrap:nowrap;gap:.5rem}
+.nav-list li{flex:0 0 auto}
+.header-actions{flex:0 0 auto;gap:1rem;margin-left:1rem}
+.email-link{margin-left:1rem;padding-left:.25rem}
+.badge-card{background:transparent;border:0;box-shadow:none;padding:.5rem 1rem 1rem}
+.badge-logo,.brand-logo,.about-logo{background:transparent}
+@media(max-width:1520px){
+  .site-header .container{padding-left:1.25rem;padding-right:1.25rem}
+  .header-inner{gap:.75rem}
+  .brand-name{font-size:.82rem}
+  .primary-nav{gap:.75rem}
+  .nav-list{gap:.3rem}
+  .nav-list a{font-size:.78rem;padding-left:.05rem;padding-right:.05rem}
+  .email-link{display:none}
+  .header-actions{margin-left:.5rem;gap:.75rem}
+  .header-actions .btn{padding:.55rem .75rem;font-size:.82rem}
+}
+@media(max-width:1240px){
+  .nav-toggle{display:inline-flex}
+  .primary-nav{display:none;position:absolute;top:76px;left:0;right:0;background-color:var(--color-white);border-bottom:1px solid var(--color-border);padding:1.25rem;flex-direction:column;align-items:flex-start;gap:1rem;box-shadow:var(--shadow-card)}
+  .nav-toggle-check:checked ~ .primary-nav{display:flex!important;visibility:visible;opacity:1;z-index:60}
+  .primary-nav.is-open{display:flex!important;visibility:visible;opacity:1;z-index:60}
+  .nav-list{flex-direction:column;align-items:flex-start;gap:.75rem;width:100%}
+  .header-actions{flex-direction:column;align-items:flex-start;width:100%;margin-left:0}
+  .email-link{display:inline-block;margin-left:0;padding-left:0}
+}
