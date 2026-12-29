@@ -1,5 +1,11 @@
 [
   {
+    "title": "Thousands wrap up their tax returns over Christmas",
+    "source": "GOV.UK",
+    "date": "2026-12-29",
+    "link": "https://www.gov.uk/government/news/thousands-wrap-up-their-tax-returns-over-christmas"
+  },
+  {
     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
     "source": "The Hacker News",
     "date": "2026-12-26",
@@ -64,11 +70,5 @@
     "source": "The Hacker News",
     "date": "2026-12-21",
     "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
-  },
-  {
-    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-    "source": "The Hacker News",
-    "date": "2026-12-19",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
   }
 ]
