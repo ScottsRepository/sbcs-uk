@@ -1,5 +1,23 @@
 [
   {
+    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "source": "The Hacker News",
+    "date": "2026-12-30",
+    "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+  },
+  {
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "source": "The Hacker News",
+    "date": "2026-12-30",
+    "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+  },
+  {
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "source": "The Hacker News",
+    "date": "2026-12-30",
+    "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+  },
+  {
     "title": "Thousands wrap up their tax returns over Christmas",
     "source": "GOV.UK",
     "date": "2026-12-29",
@@ -52,23 +70,5 @@
     "source": "The Hacker News",
     "date": "2026-12-22",
     "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
-  },
-  {
-    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-    "source": "The Hacker News",
-    "date": "2026-12-22",
-    "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-  },
-  {
-    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-    "source": "The Hacker News",
-    "date": "2026-12-21",
-    "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
-  },
-  {
-    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-    "source": "The Hacker News",
-    "date": "2026-12-21",
-    "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
   }
 ]
