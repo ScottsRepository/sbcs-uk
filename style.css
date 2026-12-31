@@ -590,6 +590,15 @@ a:hover {
   box-shadow: var(--shadow-card);
 }
 
+.founder-photo {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: var(--radius-md);
+  margin: 0 auto 1.5rem;
+}
+
 .contact-actions {
   display: flex;
   align-items: center;
