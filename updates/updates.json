@@ -1,5 +1,11 @@
 [
   {
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "source": "The Hacker News",
+    "date": "2027-01-01",
+    "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+  },
+  {
     "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
     "source": "The Hacker News",
     "date": "2026-12-31",
@@ -64,11 +70,5 @@
     "source": "The Hacker News",
     "date": "2026-12-23",
     "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
-  },
-  {
-    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-    "source": "The Hacker News",
-    "date": "2026-12-22",
-    "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
   }
 ]
